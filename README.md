@@ -14,16 +14,16 @@ Get the latest version from the [Releases page](https://github.com/kemmaliu/body
 
 | Your computer | Download |
 |---|---|
-| Mac with Apple Silicon (M1 and later) | `Body Double-…-arm64.dmg` |
-| Mac with Intel | `Body Double-….dmg` |
-| Windows | `Body Double Setup ….exe` |
-| Linux | `Body Double-….AppImage` |
+| Mac with Apple Silicon (M1 and later) | `Body-Double-…-arm64.dmg` |
+| Mac with Intel | `Body-Double-….dmg` |
+| Windows | `Body-Double-Setup-….exe` |
+| Linux | `Body-Double-….AppImage` |
 
 The app isn't signed by Apple or Microsoft (that costs money every year), so the first launch needs one extra step:
 
 - **Mac:** open the `.dmg` and drag Body Double into Applications. The first time, **right-click** the app and choose **Open**, then **Open** again. If macOS says the app is damaged, run `xattr -cr "/Applications/Body Double.app"` in Terminal, then open it.
 - **Windows:** if SmartScreen appears, click **More info → Run anyway**.
-- **Linux:** make the file executable (`chmod +x Body*.AppImage`) and run it. The menu-bar icon needs a desktop with tray support (on GNOME, the AppIndicator extension).
+- **Linux:** make the file executable (`chmod +x Body-Double-*.AppImage`) and run it. The menu-bar icon needs a desktop with tray support (on GNOME, the AppIndicator extension).
 
 The companion has no Dock or taskbar icon. It lives in your **menu bar** (Mac) or **system tray** (Windows/Linux): click the little stick figure there to switch modes, see your time, customize or quit.
 
