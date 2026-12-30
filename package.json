@@ -9,7 +9,7 @@
   "main": "src/main.js",
   "scripts": {
     "start": "electron .",
-    "test": "node --test test/",
+    "test": "node --test",
     "icons": "electron tools/make-icons.js",
     "dist": "electron-builder"
   },
