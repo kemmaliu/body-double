@@ -1,0 +1,12 @@
+{
+  "name": "You",
+  "modes": [
+    { "id": "thesis",    "name": "Research / Thesis", "look": "stick", "pose": "work", "label": "deep research", "chart": ["#2a78d6", "#3987e5"] },
+    { "id": "recruit",   "name": "Recruiting Prep",   "look": "stick", "pose": "work", "label": "self-teach",    "chart": ["#eb6834", "#d95926"] },
+    { "id": "school",    "name": "Schoolwork",        "look": "stick", "pose": "work", "label": "homework",      "chart": ["#1baf7a", "#199e70"] },
+    { "id": "music",     "name": "Music",             "look": "stick", "pose": "work", "label": "jamming",       "chart": ["#eda100", "#c98500"] },
+    { "id": "logistics", "name": "Emails & Apps",     "look": "stick", "pose": "work", "label": "inbox zero",    "chart": ["#e87ba4", "#d55181"] },
+    { "id": "finance",   "name": "Finances & Bills",  "look": "stick", "pose": "work", "label": "paying bills",  "chart": ["#008300", "#008300"] },
+    { "id": "rest",      "name": "Resting",           "look": "stick", "pose": "rest", "label": "zzz…",          "chart": ["#6250d6", "#9085e9"] }
+  ]
+}

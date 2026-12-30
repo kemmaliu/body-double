@@ -1,0 +1,70 @@
+{
+  "name": "body-double",
+  "productName": "Body Double",
+  "version": "1.0.0",
+  "description": "A little companion that sits in the corner of your screen while you work, and keeps track of where your time goes.",
+  "license": "MIT",
+  "author": "Katherine Liu",
+  "repository": "github:kemmaliu/body-double",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/",
+    "icons": "electron tools/make-icons.js",
+    "dist": "electron-builder"
+  },
+  "build": {
+    "appId": "io.github.kemmaliu.bodydouble",
+    "productName": "Body Double",
+    "files": [
+      "src/**",
+      "looks/**",
+      "assets/**",
+      "package.json"
+    ],
+    "directories": {
+      "buildResources": "build",
+      "output": "dist"
+    },
+    "mac": {
+      "category": "public.app-category.productivity",
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "arm64",
+            "x64"
+          ]
+        }
+      ],
+      "identity": null,
+      "extendInfo": {
+        "LSUIElement": true
+      }
+    },
+    "win": {
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    },
+    "linux": {
+      "target": "AppImage",
+      "category": "Utility"
+    },
+    "publish": {
+      "provider": "github",
+      "owner": "kemmaliu",
+      "repo": "body-double",
+      "releaseType": "release"
+    }
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "allowScripts": {
+    "electron@33.4.11": true
+  }
+}

@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'">
+  <title>Time spent</title>
+  <link rel="stylesheet" href="stats.css">
+</head>
+<body>
+  <section>
+    <div class="row">
+      <button id="prev" aria-label="Previous day">◀</button>
+      <h1 id="day-title"></h1>
+      <button id="next" aria-label="Next day">▶</button>
+    </div>
+    <p id="day-headline" class="muted"></p>
+    <div id="day-bar"></div>
+    <table id="day-table"></table>
+  </section>
+
+  <section>
+    <div class="row">
+      <h2>Trends</h2>
+      <div id="ranges" class="seg"></div>
+    </div>
+    <div id="legend" class="legend"></div>
+    <div id="trend"></div>
+    <table id="range-table"></table>
+  </section>
+
+  <p class="muted small" id="data-dir"></p>
+  <div id="tip" hidden></div>
+  <script src="stats.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+:root {
+  color-scheme: light;
+  --surface: #ffffff;
+  --text: #1f1f1e;
+  --text-2: #5f5e5a;
+  --muted: #8a8984;
+  --grid: #e6e5e0;
+  --hover: #f3f2ee;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --surface: #1a1a19;
+    --text: #f0efec;
+    --text-2: #c3c2b7;
+    --muted: #8f8e86;
+    --grid: #33332f;
+    --hover: #262624;
+  }
+}
+
+body {
+  margin: 0; padding: 20px 24px;
+  background: var(--surface); color: var(--text);
+  font: 14px -apple-system, sans-serif;
+}
+section { margin-bottom: 32px; }
+h1, h2 { margin: 0; font-size: 18px; font-weight: 600; }
+h1 { min-width: 220px; text-align: center; }
+.row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.muted { color: var(--text-2); }
+.small { font-size: 12px; color: var(--muted); }
+button {
+  background: none; border: 1px solid var(--grid); color: var(--text);
+  border-radius: 6px; padding: 3px 10px; cursor: pointer; font: inherit;
+}
+button:disabled { opacity: .35; cursor: default; }
+
+.seg { display: flex; gap: 4px; margin-left: auto; }
+.seg button[aria-pressed="true"] { background: var(--text); color: var(--surface); border-color: var(--text); }
+
+#day-bar { margin: 12px 0; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 12px 0 4px; color: var(--text-2); font-size: 12px; }
+.swatch { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+
+table { border-collapse: collapse; width: 100%; margin-top: 8px; font-variant-numeric: tabular-nums; }
+td, th { padding: 5px 8px; text-align: right; border-bottom: 1px solid var(--grid); }
+td:first-child, th:first-child { text-align: left; }
+th { font-weight: 500; color: var(--muted); font-size: 12px; }
+
+#trend { position: relative; }
+#trend svg { display: block; overflow: visible; }
+.axis text { fill: var(--muted); font-size: 11px; }
+.axis line { stroke: var(--grid); }
+.col:hover .hit { fill: var(--hover); }
+
+#tip {
+  position: fixed; pointer-events: none; z-index: 10;
+  background: var(--surface); color: var(--text);
+  border: 1px solid var(--grid); border-radius: 8px; padding: 8px 10px;
+  box-shadow: 0 4px 14px rgba(0,0,0,.15); font-size: 12px; min-width: 150px;
+}
+#tip b { display: block; margin-bottom: 4px; }
+#tip div { display: flex; justify-content: space-between; gap: 12px; }

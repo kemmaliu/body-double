@@ -1,0 +1,27 @@
+{
+  "timing": {
+    "showForSeconds": 25,
+    "workEveryMinutes": 15,
+    "restNudgeAfterMinutes": 45,
+    "restNudgeEveryMinutes": 20
+  },
+  "any": [
+    "Doing this now means Future {name} doesn't have to.",
+    "Tomorrow-you is just today-you with less time.",
+    "Saving Future {name} from this, one minute at a time.",
+    "Just 10 minutes. That's 10 minutes Future {name} gets back.",
+    "Pushing it to tomorrow just hands it to Future {name}.",
+    "Future {name} is you. Be nice to them."
+  ],
+  "thesis":    ["Every paragraph now is one Future {name} doesn't write the night before."],
+  "recruit":   ["Learn it today so Future {name} walks in already knowing it."],
+  "school":    ["Each problem now is one Future {name} doesn't do at 1 am."],
+  "music":     ["Practice now, and Future {name} plays it without thinking."],
+  "logistics": ["5 minutes now, or a whole guilty day for Future {name}.", "Hit send. Future {name} is free of it."],
+  "finance":   ["Pay it now and Future {name} never sees a late fee."],
+  "rest": [
+    "Rest is good. When you're ready, Future {name} would love 10 minutes of help.",
+    "Is there one small thing you could save Future {name} from tomorrow?",
+    "No pressure. Just: what would Future {name} thank you for?"
+  ]
+}
